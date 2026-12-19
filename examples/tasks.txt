@@ -1,0 +1,6 @@
+Submit OpenClaw DEV post | 2026-12-23 23:59 PST | value 5 | 45m
+Pay electricity bill tomorrow | value 4 | 10m
+Publish weekly summary | 2026-12-21 09:00 WIB | value 3 | 30m
+Book train tickets for holiday | in 3 days | value 4 | 20m
+Water the plants today | value 2 | 5m
+Submit OpenClaw DEV post | 2026-12-23 23:59 PST | value 5 | 45m
